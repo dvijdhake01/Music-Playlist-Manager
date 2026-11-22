@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-coral-50: #FFF5F3;
+  --color-coral-100: #FFE8E3;
+  --color-coral-200: #FFD0C7;
+  --color-coral-300: #FFAFA0;
+  --color-coral-400: #F5816C;
+  --color-coral-500: #E05A47;
+  --color-coral-600: #C84432;
+  --color-coral-700: #A63425;
+  --color-coral-800: #892D21;
+  --color-coral-900: #72291F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.25rem;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  code, pre, kbd, samp {
+    font-family: var(--font-mono);
+  }
+}
+
+.dark body {
+  letter-spacing: 0.008em;
+}
+
+/* Subtle horizontal scrollbar for the linked list track */
+.dll-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.dll-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dll-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(113, 113, 122, 0.25);
+  border-radius: 9999px;
+}
+
+.dll-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(224, 90, 71, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

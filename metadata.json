@@ -1,0 +1,8 @@
+{
+  "name": "Music Playlist Manager — Doubly Linked List",
+  "description": "Interactive Doubly Linked List music playlist simulator and Data Structures mini project showcase for S.Y. B.Tech Computer Engineering (PCCS2205).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
