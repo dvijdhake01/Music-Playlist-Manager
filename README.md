@@ -6,6 +6,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![C](https://img.shields.io/badge/Concept-C-A8B9CC?logo=c&logoColor=black)](https://en.cppreference.com/w/c)
 [![GitHub stars](https://img.shields.io/github/stars/dvijdhake01/Music-Playlist-Manager?style=flat)](https://github.com/dvijdhake01/Music-Playlist-Manager/stargazers)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://music-playlist-manager-eight.vercel.app)
 
 **Learn data structures through an interactive music playlist.**
 
